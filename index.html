@@ -1,0 +1,432 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>P. Thanusika Sri | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #faf7ff;
+    color: #332344;
+}
+
+/* NAVIGATION */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #e8dff2;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #8655bd;
+}
+
+nav a {
+    text-decoration: none;
+    color: #49365e;
+    margin-left: 18px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #a66de0;
+}
+
+/* HERO */
+.hero {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: linear-gradient(135deg, #eadcff, #faf7ff);
+}
+
+.hero .welcome {
+    color: #9863c9;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 65px);
+    color: #7041a2;
+    margin: 15px 0;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #665775;
+    font-size: 17px;
+}
+
+.btn {
+    display: inline-block;
+    width: fit-content;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: #8655bd;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #60368f;
+    transform: translateY(-3px);
+}
+
+/* COMMON SECTIONS */
+section {
+    padding: 80px 10%;
+}
+
+.title {
+    text-align: center;
+    font-size: 35px;
+    color: #8050b0;
+    margin-bottom: 40px;
+}
+
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+    line-height: 1.9;
+    color: #655675;
+}
+
+/* SKILLS */
+.skills-section {
+    background: #efe5ff;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.skill {
+    background: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    color: #7950a9;
+    font-weight: bold;
+    box-shadow: 0 3px 10px #dfd0ef;
+}
+
+/* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 20px #e9dff3;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px #d8c4ec;
+}
+
+.card h3 {
+    color: #8050b0;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #665775;
+    line-height: 1.7;
+}
+
+/* ALTERNATE SECTION */
+.events-section {
+    background: #efe5ff;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+    background: #e8d9fb;
+}
+
+.contact p {
+    margin: 15px;
+}
+
+.contact a {
+    color: #7041a2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    background: #332344;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE */
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .hero {
+        padding: 80px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">Thanusika Sri.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certificates</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+    <h1>I'm P. Thanusika Sri</h1>
+
+    <h2>ECE Undergraduate | Aspiring Engineer</h2>
+
+    <p>
+        Currently pursuing Electronics and Communication
+        Engineering at KPRIET. Passionate about technology,
+        engineering, innovation and continuous learning.
+    </p>
+
+    <a href="#about" class="btn">Discover More</a>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <div class="about">
+
+        <p>
+            I am P. Thanusika Sri, an undergraduate student
+            pursuing Electronics and Communication Engineering
+            at KPRIET.
+
+            I am enthusiastic about exploring new technologies,
+            developing technical knowledge and gaining
+            practical experience.
+
+            My learning journey includes MATLAB, Simulink,
+            programming and participation in technical events,
+            workshops and hackathons.
+
+            I believe in continuous learning, teamwork
+            and creative problem-solving.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section class="skills-section" id="skills">
+
+    <h2 class="title">My Technical Skills</h2>
+
+    <div class="skills">
+
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">Python</span>
+        <span class="skill">MATLAB</span>
+        <span class="skill">Simulink</span>
+        <span class="skill">Electronics</span>
+        <span class="skill">Communication Engineering</span>
+
+    </div>
+
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+
+    <h2 class="title">Certifications</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>MATLAB Onramp</h3>
+            <p>
+                Completed MATLAB Onramp training
+                offered by MathWorks.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Simulink</h3>
+            <p>
+                Simulink certification and technical learning.
+                Exact certificate title to be added.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Google K12</h3>
+            <p>
+                Google K12 certificate.
+                Exact course title to be added.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EVENTS -->
+<section class="events-section" id="events">
+
+    <h2 class="title">Events & Achievements</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>PSG Technical Event</h3>
+            <p>
+                Participated in a technical event
+                conducted at PSG.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Automotive Cybersecurity Workshop</h3>
+            <p>
+                Participated in a PSG workshop focused
+                on Automotive Cybersecurity.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Fusion Inter-College Hackathon</h3>
+            <p>
+                Participated in an inter-college hackathon,
+                gaining exposure to teamwork and
+                innovative problem-solving.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="title">Let's Connect</h2>
+
+    <p>
+        Interested in connecting, learning and
+        collaborating on technology!
+    </p>
+
+    <p>
+        <a href="https://www.linkedin.com/in/thanusika-sri-920a55413/"
+           target="_blank" rel="noopener noreferrer">
+           LinkedIn Profile
+        </a>
+    </p>
+
+    <p>
+        <a href="https://github.com/thanusika2009-droid"
+           target="_blank" rel="noopener noreferrer">
+           GitHub Profile
+        </a>
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 P. Thanusika Sri | ECE Portfolio</p>
+</footer>
+
+<script>
+    console.log("Welcome to my portfolio!");
+
+    // Smooth section navigation is enabled through CSS.
+</script>
+
+</body>
+  </html>
+  
